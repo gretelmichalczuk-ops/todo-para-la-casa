@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TODO PARA LA CASA | Herrería, pintura, albañilería, cerámicos y plomería</title>
+  <meta name="description" content="TODO PARA LA CASA: herrería, pintura, albañilería, cerámicos, plomería y todo general para su hogar. Atendemos a particulares y contratistas. Consultá por WhatsApp.">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="marca" href="#inicio" aria-label="TODO PARA LA CASA, ir al inicio">
+        <span class="marca__icono" aria-hidden="true">🏠</span>
+        <span class="marca__texto">
+          <strong>TODO PARA LA CASA</strong>
+          <small>Soluciones para tu hogar</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#presupuesto">Presupuesto</a>
+        <a href="#contacto">Contacto</a>
+        <a class="menu__whatsapp" data-wa data-mensaje="Hola, quiero consultar por sus servicios para la casa." href="#">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="hero__forma" aria-hidden="true"></div>
+      <div class="contenedor hero__contenido">
+        <p class="etiqueta">Herrería · Pintura · Albañilería · Cerámicos · Plomería</p>
+        <h1>TODO PARA <br>LA CASA</h1>
+        <p class="hero__bajada">Todo lo que tu hogar necesita, en un solo lugar.</p>
+        <p class="hero__texto">
+          Hacemos trabajos de herrería, pintura, albañilería, cerámicos, plomería
+          y arreglos generales. Atendemos tanto a familias que quieren mejorar su
+          casa como a contratistas que necesitan un equipo de confianza.
+        </p>
+        <div class="hero__acciones">
+          <a class="boton boton--principal" data-wa data-mensaje="Hola, quiero consultar un trabajo para mi casa. ¿Podés ayudarme?" href="#">Consultar por WhatsApp</a>
+          <a class="boton boton--secundario" href="#servicios">Ver servicios</a>
+        </div>
+        <ul class="hero__datos">
+          <li><strong>5</strong><span>rubros en un mismo lugar</span></li>
+          <li><strong>2</strong><span>tipos de clientes: hogar y obra</span></li>
+          <li><strong>1</strong><span>contacto directo por WhatsApp</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion" id="servicios">
+      <div class="contenedor">
+        <div class="encabezado">
+          <p class="etiqueta">Lo que hacemos</p>
+          <h2>Servicios para cada rincón de tu casa</h2>
+          <p class="encabezado__texto">
+            Elegí el rubro que necesitás y escribinos directamente por WhatsApp
+            con una consulta. También podés pedir ayuda con varios trabajos a la vez.
+          </p>
+        </div>
+        <div class="grilla-servicios" id="grillaServicios"></div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--clara" id="proceso">
+      <div class="contenedor">
+        <div class="encabezado">
+          <p class="etiqueta">Cómo trabajamos</p>
+          <h2>Simple, sin vueltas</h2>
+        </div>
+        <ol class="pasos">
+          <li>
+            <span class="pasos__numero">1</span>
+            <div>
+              <h3>Contanos qué necesitás</h3>
+              <p>Escribinos por WhatsApp con una foto o una descripción del trabajo.</p>
+            </div>
+          </li>
+          <li>
+            <span class="pasos__numero">2</span>
+            <div>
+              <h3>Acordamos el detalle</h3>
+              <p>Vemos el lugar si hace falta, definimos materiales, alcance y fecha.</p>
+            </div>
+          </li>
+          <li>
+            <span class="pasos__numero">3</span>
+            <div>
+              <h3>Hacemos el trabajo</h3>
+              <p>Se ejecuta el arreglo o la instalación y revisamos juntos el resultado.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="seccion" id="trabajos">
+      <div class="contenedor">
+        <div class="encabezado">
+          <p class="etiqueta">Galería</p>
+          <h2>Trabajos que sabemos hacer</h2>
+          <p class="encabezado__texto">Una muestra de los tipos de trabajos que realizamos. Las imágenes son ilustrativas.</p>
+        </div>
+        <div class="galeria">
+          <article class="galeria__item galeria__item--uno">
+            <span class="galeria__emoji" aria-hidden="true">⚙️</span>
+            <div><h3>Rejas y portones</h3><p>Herrería a medida</p></div>
+          </article>
+          <article class="galeria__item galeria__item--dos">
+            <span class="galeria__emoji" aria-hidden="true">🖌️</span>
+            <div><h3>Pintura integral</h3><p>Interiores y exteriores</p></div>
+          </article>
+          <article class="galeria__item galeria__item--tres">
+            <span class="galeria__emoji" aria-hidden="true">🧱</span>
+            <div><h3>Refacción de ambientes</h3><p>Albañilería y revoques</p></div>
+          </article>
+          <article class="galeria__item galeria__item--cuatro">
+            <span class="galeria__emoji" aria-hidden="true">🚿</span>
+            <div><h3>Instalaciones y arreglos</h3><p>Plomería y cerámicos</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--clara" id="opiniones">
+      <div class="contenedor">
+        <div class="encabezado">
+          <p class="etiqueta">Opiniones</p>
+          <h2>Lo que dicen nuestros clientes</h2>
+          <p class="encabezado__texto">Testimonios de ejemplo: reemplazalos por comentarios reales de tus clientes.</p>
+        </div>
+        <div class="opiniones">
+          <blockquote class="opinion">
+            <p>«Nos arreglaron la pérdida de agua en un día y dejaron todo limpio. Muy buena atención.»</p>
+            <footer><strong>María L.</strong><span>Cliente particular</span></footer>
+          </blockquote>
+          <blockquote class="opinion">
+            <p>«Trabajamos con ellos en tres obras y siempre cumplen con los plazos y el presupuesto.»</p>
+            <footer><strong>Diego R.</strong><span>Contratista</span></footer>
+          </blockquote>
+          <blockquote class="opinion">
+            <p>«Pintaron toda la casa y la terminaron antes de lo previsto. Excelente equipo.»</p>
+            <footer><strong>Silvia M.</strong><span>Cliente particular</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="presupuesto">
+      <div class="contenedor presupuesto">
+        <div class="presupuesto__texto">
+          <p class="etiqueta">Presupuesto rápido</p>
+          <h2>Contanos qué necesitás y te escribimos</h2>
+          <p>
+            Marcá los rubros que te interesan y describí el trabajo. Armamos un
+            mensaje listo y lo enviamos directamente a nuestro WhatsApp.
+          </p>
+          <p class="presupuesto__aviso">
+            No es un formulario que se guarda en un servidor: el pedido se abre
+            en WhatsApp para que lo revises y lo envíes.
+          </p>
+        </div>
+
+        <form class="formulario" id="formularioPresupuesto" novalidate>
+          <fieldset class="campo">
+            <legend>¿Qué trabajo necesitás hacer? Marcá uno o más rubros</legend>
+            <div class="casillas" id="casillasServicios"></div>
+          </fieldset>
+
+          <div class="campo">
+            <label for="nombre">Tu nombre <span>(opcional)</span></label>
+            <input type="text" id="nombre" name="nombre" placeholder="Cómo te llamás">
+          </div>
+
+          <div class="campo">
+            <label for="detalle">Contanos el trabajo</label>
+            <textarea id="detalle" name="detalle" rows="4" placeholder="Ejemplo: quiero pintar dos habitaciones y cambiar las cañerías del baño…"></textarea>
+          </div>
+
+          <p class="formulario__error" id="errorFormulario" role="alert"></p>
+          <button class="boton boton--principal boton--ancho" type="submit">Enviar pedido por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="seccion seccion--clara" id="contacto">
+      <div class="contenedor contacto">
+        <div class="contacto__bloque">
+          <p class="etiqueta">Dónde y cuándo</p>
+          <h2>Atendemos tu hogar o tu obra</h2>
+          <ul class="datos-contacto">
+            <li><span aria-hidden="true">📍</span><div><strong>Zona de trabajo</strong><p data-zona></p></div></li>
+            <li><span aria-hidden="true">🕘</span><div><strong>Horarios de atención</strong><p data-horarios></p></div></li>
+            <li><span aria-hidden="true">📱</span><div><strong>WhatsApp y teléfono</strong><p data-telefono></p></div></li>
+          </ul>
+        </div>
+
+        <div class="contacto__accion">
+          <h3>¿Tenés un trabajo en mente?</h3>
+          <p>Escribinos con fotos o una descripción y te respondemos para ver cómo lo resolvemos.</p>
+          <a class="boton boton--principal boton--ancho" data-wa data-mensaje="Hola, quiero consultar por un trabajo. ¿Están disponibles?" href="#">Abrir WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="preguntas">
+      <div class="contenedor preguntas">
+        <div class="encabezado">
+          <p class="etiqueta">Preguntas frecuentes</p>
+          <h2>Antes de escribirnos</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>¿Trabajan con particulares y también con contratistas?</summary>
+            <p>Sí. Podés consultar para tu casa o para una obra; el presupuesto se arma según el tipo de trabajo y su tamaño.</p>
+          </details>
+          <details>
+            <summary>¿Hacen visitas a domicilio?</summary>
+            <p>Cuando el trabajo lo requiere, acordamos una visita para ver el lugar, tomar medidas y definir los materiales.</p>
+          </details>
+          <details>
+            <summary>¿Puedo pedir varios rubros en la misma consulta?</summary>
+            <p>Sí. En la sección «Presupuesto rápido» podés marcar todos los rubros que necesitás en un solo mensaje.</p>
+          </details>
+          <details>
+            <summary>¿Cómo recibo el presupuesto?</summary>
+            <p>Por el mismo WhatsApp por el que nos escribiste, con el detalle del trabajo acordado.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <div>
+        <strong>TODO PARA LA CASA</strong>
+        <p>Herrería, pintura, albañilería, cerámicos, plomería y todo general para su hogar.</p>
+      </div>
+      <div>
+        <p><span data-telefono></span></p>
+        <p><span data-zona></span></p>
+        <p>© <span id="anio"></span> · Todos los derechos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-flotante" data-wa data-mensaje="Hola, quiero hacer una consulta sobre TODO PARA LA CASA." href="#" aria-label="Consultar por WhatsApp" title="Consultar por WhatsApp">💬</a>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
