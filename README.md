@@ -2,6 +2,9 @@
 
 Sitio web para un negocio de servicios del hogar: herrería, pintura, albañilería, cerámicos, plomería y todo general para su hogar.
 
+- **Sitio publicado:** https://todo-para-la-casa.vercel.app
+- **Repositorio:** https://github.com/gretelmichalczuk-ops/todo-para-la-casa
+
 Pensado para dos públicos: **dueños de casa** que quieren arreglar o mejorar su vivienda y **contratistas** que necesitan un equipo para sus obras. La acción principal es **contactar por WhatsApp**, disponible en botones de servicios, cabecera, pie y un botón flotante.
 
 ## Contenido
